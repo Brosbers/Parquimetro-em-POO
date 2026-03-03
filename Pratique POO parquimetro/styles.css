@@ -1,0 +1,72 @@
+/* Reset básico e fonte para toda a página */
+* {
+    margin: 0;                 
+    padding: 0;                
+    box-sizing: border-box;    
+    font-family: Arial, sans-serif; /* fonte legível e neutra */
+}
+
+/* Corpo da página */
+body {
+    display: flex;             
+    justify-content: center;   /* centraliza horizontalmente */
+    align-items: center;       /* centraliza verticalmente */
+    height: 100vh;             /* ocupa 100% da altura da tela */
+    background-color: #d9f0ff; /* azul claro, lembrando céu ou sinalização */
+}
+
+/* Caixa principal do parquímetro */
+#parquimetro-container {
+    background-color: #f7f7f7;               /* cinza claro da caixa */
+    padding: 30px;                          
+    border-radius: 12px;                     /* cantos arredondados */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15); /* sombra leve */
+    display: flex;                          
+    flex-direction: column;                  /* organiza elementos em coluna */
+    align-items: center;                     /* centraliza conteúdo */
+    border: 2px solid #007bff;              /* contorno azul, lembrando sinalização */
+}
+
+/* Título */
+h1 {
+    margin-bottom: 25px;
+    color: #004085;                          /* azul escuro para destaque */
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);  /* leve sombra para título */
+}
+
+/* Input de valor */
+input[type="number"] {
+    padding: 12px;
+    width: 220px;
+    margin-bottom: 15px;
+    border: 2px solid #0056b3;              /* borda azul escuro */
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #e9f5ff;              /* azul bem claro */
+}
+
+/* Botão calcular */
+button {
+    padding: 12px 25px;
+    border: none;
+    background-color: #ffc107;               /* amarelo como placa de aviso */
+    color: #212529;                         /* texto escuro */
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;                        /* muda cursor ao passar por cima */
+    transition: background-color 0.3s, transform 0.2s; /* animações suaves */
+}
+
+button:hover {
+    background-color: #e0a800;              /* amarelo mais escuro no hover */
+    transform: translateY(-2px);            /* leve elevação do botão */
+}
+
+/* Parágrafo do resultado */
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #004085;                          /* azul escuro, combinando com título */
+    text-align: center;                      /* centraliza dentro da caixa */
+}
